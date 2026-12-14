@@ -1,0 +1,15 @@
+# Configuración de Firebase App Hosting
+runConfig:
+  minInstances: 0   # escala a cero cuando nadie visita la web: casi sin coste
+  maxInstances: 2
+  cpu: 1
+  memoryMiB: 512
+
+env:
+  # Cambia este valor por la URL final (la *.hosted.app que te dé Firebase o tu dominio propio).
+  # Se usa para canonical, sitemap, robots y Open Graph.
+  - variable: NEXT_PUBLIC_SITE_URL
+    value: https://julianbriseno-99.web.app
+    availability:
+      - BUILD
+      - RUNTIME
