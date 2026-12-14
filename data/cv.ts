@@ -1,5 +1,5 @@
 // Fuente única del CV: la web y el PDF salen de aquí.
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://julianbriseno-99.web.app";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://cv-julian-web--cvjulian.europe-west4.hosted.app";
 
 export const person = {
   name: "Julián Briseño",
